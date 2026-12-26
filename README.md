@@ -13,7 +13,7 @@
 </p>
 
 <p align="center">
-  <a href="https://itstrako.github.io/jarvis/"><b>Web del proyecto</b></a>
+  <a href="https://amin-soubai.github.io/jarvis/"><b>Web del proyecto</b></a>
   &nbsp;·&nbsp; <a href="#instalación">Instalación</a>
   &nbsp;·&nbsp; <a href="#capacidades">Capacidades</a>
   &nbsp;·&nbsp; <a href="docs/SEGURIDAD.md">Seguridad</a>
@@ -108,7 +108,7 @@ algo falla, busca otra vía antes de responder. Nunca da por hecho lo que no ha 
 No hace falta tener Python ni permisos de administrador: el instalador lo prepara todo.
 
 ```powershell
-git clone https://github.com/ItsTrako/jarvis.git C:\JARVIS
+git clone https://github.com/amin-soubai/jarvis.git C:\JARVIS
 cd C:\JARVIS
 .\INSTALAR.cmd
 ```
