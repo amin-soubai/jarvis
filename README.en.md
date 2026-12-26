@@ -13,7 +13,7 @@
 </p>
 
 <p align="center">
-  <a href="https://itstrako.github.io/jarvis/en/"><b>Project website</b></a>
+  <a href="https://amin-soubai.github.io/jarvis/en/"><b>Project website</b></a>
   &nbsp;·&nbsp; <a href="#installation">Installation</a>
   &nbsp;·&nbsp; <a href="#features">Features</a>
   &nbsp;·&nbsp; <a href="#security">Security</a>
@@ -110,7 +110,7 @@ fails, finds another way before answering. It never claims something it hasn't c
 You don't need Python or administrator rights: the installer sets everything up.
 
 ```powershell
-git clone https://github.com/ItsTrako/jarvis.git C:\JARVIS
+git clone https://github.com/amin-soubai/jarvis.git C:\JARVIS
 cd C:\JARVIS
 .\INSTALAR.cmd
 ```
