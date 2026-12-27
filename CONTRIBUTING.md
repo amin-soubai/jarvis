@@ -13,7 +13,7 @@ herramientas o voces.
 ## Preparar el entorno
 
 ```powershell
-git clone https://github.com/ItsTrako/jarvis.git
+git clone https://github.com/amin-soubai/jarvis.git
 cd jarvis
 .\INSTALAR.cmd                # crea .venv e instala dependencias
 cd frontend

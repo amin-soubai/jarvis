@@ -205,7 +205,7 @@ p{margin:26px 0 0;font:400 27px/1.45 IN,sans-serif;color:#cbc2e6;letter-spacing:
 <div class="t"><div class="e">%(s_eyebrow)s</div><h1>J.A.R.V.I.S.</h1>
 <p>%(s_text)s</p>
 <div class="c">%(s_chips)s</div></div>
-<div class="u">github.com/ItsTrako/jarvis</div>
+<div class="u">github.com/amin-soubai/jarvis</div>
 </div></body></html>"""
 
 

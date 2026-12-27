@@ -78,7 +78,7 @@ h1 span{display:block;white-space:nowrap}
 </div>
 <div class="foot">
   <div class="stats"><span>+50 herramientas</span><span>Voz 24/7</span><span>IA local</span></div>
-  <div class="url">github.com/ItsTrako/jarvis</div>
+  <div class="url">github.com/amin-soubai/jarvis</div>
 </div>
 <div class="noise"></div>
 </div>
